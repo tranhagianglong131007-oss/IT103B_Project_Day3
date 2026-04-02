@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../Css/register.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Đăng ký tài khoản</h2>
+
+        <form onsubmit="register(event)">
+
+            <label for="username">Họ và tên</label>
+            <input type="text" id="username">
+            <p class="error-name error"></p>
+
+            <label for="email">Email</label>
+            <input type="text" id="email">
+            <p class="error-email error"></p>
+
+            <label for="password">Mật khẩu</label>
+            <input type="password" id="password">
+            <p class="error-password error"></p>
+
+            <label for="confirmPassword">Xác nhận mật khẩu</label>
+            <input type="password" id="confirmPassword">
+            <p class="error-confirm error"></p>
+
+            <button type="submit">Đăng ký</button>
+
+            <p>Đã có tài khoản? <a href="./login.html">Đăng nhập ngay</a></p>
+
+        </form>
+    </div>
+
+    <script src="../Js/register.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Management - No Thead/Tbody</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../Css/bookingPage.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">GYM MANAGEMENT</div>
+        <nav>
+            <a href="./home.html" style="color: white;">Trang chủ</a>
+            <a href="#" style="color: white;">Lịch tập</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="header-table">
+            <h1>Quản lý lịch tập</h1>
+            <button class="btn-add">Đặt lịch mới</button>
+        </div>
+
+        <div class="table-box">
+            <table id="bookingTable">
+                <tr>
+                    <th>Lớp học</th>
+                    <th>Ngày tập</th>
+                    <th>Khung giờ</th>
+                    <th>Họ tên</th>
+                    <th>Email</th>
+                    <th>Thao tác</th>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <h2>Đặt lịch mới</h2>
+
+            <div class="form-group">
+                <label>Lớp học</label>
+                <select class="form-input" id="modalClass">
+                    <option value="" disabled selected>Chọn lớp học</option>
+                    <option value="Gym">Gym</option>
+                    <option value="Yoga">Yoga</option>
+                    <option value="Zumba">Zumba</option>
+                </select>
+                <span id="errorClass" class="error"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Ngày tập</label>
+                <input type="date" class="form-input" id="modalDate">
+                <span id="errorDate" class="error   "></span>
+            </div>
+
+            <div class="form-group">
+                <label>Khung giờ</label>
+                <select class="form-input" id="modalTime">
+                    <option value="" disabled selected>Chọn khung giờ</option>
+                    <option value="07:00 - 09:00">07:00 - 09:00</option>
+                    <option value="09:00 - 11:00">09:00 - 11:00</option>
+                    <option value="13:00 - 15:00">13:00 - 15:00</option>
+                    <option value="17:00 - 19:00">17:00 - 19:00</option>
+                </select>
+                <span id="errorTime" class="error"></span>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn-cancel" id="closeModal">Hủy</button>
+                <button class="btn-save" id="saveBooking">Lưu</button>
+            </div>
+        </div>
+    </div>
+    <!-- <div class="pagination">
+        <a href="#" class="page-num">1</a>
+    </div> -->
+    <script src="../Js/bookingPage.js"></script>
+</body>
+
+</html>

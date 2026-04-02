@@ -1,0 +1,296 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Style  Header */
+header {
+    background-color: #212529;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #d1d5db;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Container chính */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Phần tiêu đề và nút thêm mới */
+.header-table {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header-table h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.btn-add {
+    background-color: #3B82F6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.btn-add:hover {
+    background-color: #4c6ef5;
+}
+
+/* Style cho Bảng  */
+.table-box {
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #E5E7EB;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Hàng tiêu đề đầu tiên  */
+table tr:first-child {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+}
+
+th {
+    text-align: left;
+    padding: 16px 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #111;
+}
+
+td {
+    padding: 16px 20px;
+    font-size: 0.95rem;
+    color: #444;
+    border-bottom: 1px solid #e9ecef;
+}
+
+/* Hàng cuối cùng không kẻ viền dưới */
+table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Nút hành động  */
+.edit-link,
+.delete-link {
+    text-decoration: none;
+    font-size: 0.95rem;
+    margin-right: 15px;
+}
+
+.edit-link {
+    color: #5c7cfa;
+}
+
+.delete-link {
+    color: #fa5252;
+}
+
+.edit-link:hover,
+.delete-link:hover {
+    text-decoration: underline;
+}
+
+/* Modal Background -*/
+.modal {
+    display: none;
+    /* Ẩn mặc định */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Làm mờ nền */
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hộp thoại Modal */
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-content h2 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* --- Form Group --- */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #f8f9fa;
+    outline: none;
+    transition: border-color 0.2s;
+    cursor: pointer;
+}
+
+.form-group select:focus {
+    border-color: #5c7cfa;
+}
+
+/* --- Modal Buttons --- */
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.btn-cancel {
+    background-color: #6c757d;
+    /* Màu xám */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-save {
+    background-color: #3B82F6;
+    /* Màu xanh */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-cancel:hover {
+    background-color: #5a6268;
+}
+
+.btn-save:hover {
+    background-color: #4c6ef5;
+}
+
+/* Định dạng chung cho cả ô chọn ngày và ô chọn lớp/giờ */
+.form-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #f8f9fa;
+    outline: none;
+    font-family: "Inter", sans-serif;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.form-input:focus {
+    border-color: #3B82F6;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(92, 124, 250, 0.1);
+}
+
+.error {
+    color: #fa5252;
+    font-size: 0.8rem;
+    margin-top: 5px;
+    display: block;
+    min-height: 1rem;
+
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.page-num {
+    background-color: #3B82F6;
+    color: white;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
